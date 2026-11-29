@@ -18,8 +18,8 @@ ui:
   watch: Mira les meves xerrades
   about_me: Sobre mi
   menu: Menú
-  invited: Xerrades convidades
-  presentations: Comunicacions en congressos
+  invited: Per invitació
+  coauthored: Comunicacions en coautoria
   recordings: Més enregistraments
   publications: Publicacions
   coordinated: Projectes que vaig coordinar
@@ -113,5 +113,4 @@ x:
   "skip": "Vés al contingut"
   "poster": "Cartell de"
   "post_lang": "EN"
-  "presentations_desc": "Comunicacions presentades per Stavroula Sokoli en congressos des del 2000, en solitari o en coautoria."
   "website": "Web del projecte"

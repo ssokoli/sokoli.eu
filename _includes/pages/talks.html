@@ -1,10 +1,19 @@
 {%- include i18n.html -%}
 <div class="page-content">{{ T.pages.talks | markdownify }}</div>
 
-{% include talks-switch.html current="invited" %}
+{%- assign all_talks = site.data.talks | concat: site.data.presentations | sort: 'start' | reverse -%}
+{%- assign main_talks = all_talks | where_exp: 'tk', 'tk.coauthored != true' -%}
+{%- assign joint_talks = all_talks | where_exp: 'tk', 'tk.coauthored == true' %}
 <div class="grid">
-  {% for tk in site.data.talks %}{% include talk-tile.html t=tk %}{% endfor %}
+  {% for tk in main_talks %}{% include talk-tile.html t=tk mark="invited" %}{% endfor %}
 </div>
+
+{% if joint_talks.size > 0 %}
+<h2 id="co-authored">{{ U.coauthored }}</h2>
+<div class="grid">
+  {% for tk in joint_talks %}{% include talk-tile.html t=tk %}{% endfor %}
+</div>
+{% endif %}
 
 {% if site.data.recordings.size > 0 %}
 <h2 id="recordings">{{ U.recordings }}</h2>

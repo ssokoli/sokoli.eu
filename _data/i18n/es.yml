@@ -18,8 +18,8 @@ ui:
   watch: Ver mis charlas
   about_me: Sobre mí
   menu: Menú
-  invited: Charlas invitadas
-  presentations: Comunicaciones en congresos
+  invited: Por invitación
+  coauthored: Comunicaciones en coautoría
   recordings: Más grabaciones
   publications: Publicaciones
   coordinated: Proyectos que coordiné
@@ -113,5 +113,4 @@ x:
   "skip": "Saltar al contenido"
   "poster": "Cartel de"
   "post_lang": "EN"
-  "presentations_desc": "Comunicaciones presentadas por Stavroula Sokoli en congresos desde 2000, en solitario o en coautoría."
   "website": "Web del proyecto"

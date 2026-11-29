@@ -18,8 +18,8 @@ ui:
   watch: Watch my talks
   about_me: About me
   menu: Menu
-  invited: Invited talks
-  presentations: Conference presentations
+  invited: Invited
+  coauthored: Co-authored presentations
   recordings: More recordings
   publications: Publications
   coordinated: Projects I coordinated
@@ -113,5 +113,4 @@ x:
   "skip": "Skip to content"
   "poster": "Poster of"
   "post_lang": "EN"
-  "presentations_desc": "Conference papers presented by Stavroula Sokoli since 2000, alone or with co-authors."
   "website": "Project website"

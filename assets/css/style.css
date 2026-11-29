@@ -106,6 +106,7 @@ em{font-style:italic}
 .rail > *{flex:0 0 auto}
 .grid{display:grid;gap:32px 16px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));padding:0;margin:0;list-style:none}
 .grid-posters{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.page-content + .grid{margin-top:40px}
 
 /* tiles */
 .tile{display:flex;flex-direction:column;gap:12px;color:var(--text);text-decoration:none;transition:transform .18s ease,outline-color .18s ease;outline:2px solid transparent;outline-offset:3px}
@@ -136,6 +137,7 @@ a.tile:hover,a.tile:focus-visible{transform:translateY(-6px);outline-color:var(-
 .tile-note{background:var(--bg)}
 .tile-label{font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:.04em;text-transform:uppercase;color:var(--accent)}
 .tile-pub .tile-label{font-size:15px}
+.tile-wide .tile-label{font-size:15px;margin-bottom:-6px}
 .tile-pub .tile-title{font-size:16px;-webkit-line-clamp:4}
 .tile-post .tile-title{font-family:var(--display);font-weight:800;font-size:27px;line-height:1.05}
 .tile-text{font-size:16px;line-height:1.45;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}

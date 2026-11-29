@@ -39,7 +39,7 @@ This site does not require paid hosting or a database.
 
 The homepage and About page share the optimised portrait `assets/portrait-stavroula.avif`. The source was provided by the site owner; the deployed image is 420 × 420 pixels and uses AVIF compression.
 
-The Talks page features two video embeds and a thumbnail gallery generated from video IDs already listed in `_data/talks.yml`, `_data/presentations.yml`, and `_data/recordings.yml`. To add another **confirmed** recording, add its YouTube video ID to the appropriate YAML item. Do not present conference videos featuring other speakers as the site owner's talks.
+The Talks page shows the entries of `_data/talks.yml` and `_data/presentations.yml` in one list, newest first by `start:` (the first day of the event). Entries with `invited: true` get the red "Invited" label. Presentations with `coauthored: true` are listed at the end, under "Co-authored presentations"; the presentations with Zabalbeascoa stay in the main list. `_data/recordings.yml` adds a "More recordings" section below. The old `/presentations/` pages redirect to `/talks/`. To add another **confirmed** recording, add its YouTube video ID to the appropriate YAML item. Do not present conference videos featuring other speakers as the site owner's talks.
 
 Each talk tile shows one picture, chosen in this order: `photo:` (a photo of the event), then `slide:` (the first slide of the presentation), then the YouTube thumbnail of `video:`. Without any of these, the tile shows the city.
 

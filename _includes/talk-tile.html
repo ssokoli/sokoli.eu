@@ -11,6 +11,7 @@
     {% else %}<span class="tile-city">{{ t.place | default: t.year | split: ',' | first | escape }}</span>{% endif %}
     {% if t.video %}<span class="tile-play" aria-hidden="true"></span>{% endif %}
   </span>
+  {% if include.mark == "invited" and t.invited %}<span class="tile-label">{{ U.invited }}</span>{% endif %}
   <span class="tile-title">{{ t.title | escape }}</span>
-  <span class="tile-meta">{% if t.authors %}{{ t.authors | escape }}. {% endif %}{{ t.venue | escape }}{% if t.place %}, {{ t.place | escape }}{% endif %}{% if t.date %}, {{ t.date | escape }}{% endif %}</span>
+  <span class="tile-meta">{% if t.authors and t.authors != 'Sokoli, S.' and t.authors != 'Σοκόλη, Σ.' %}{{ t.authors | escape }}. {% endif %}{{ t.venue | escape }}{% if t.place %}, {{ t.place | escape }}{% endif %}{% if t.date %}, {{ t.date | escape }}{% endif %}</span>
 {% if href != '' %}</a>{% else %}</div>{% endif %}
