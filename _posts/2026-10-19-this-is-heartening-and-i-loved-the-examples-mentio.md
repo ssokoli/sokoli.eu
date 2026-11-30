@@ -1,4 +1,5 @@
 ---
+thumbnail: "/assets/journal/2026-10-19-7517834573498753024-1.jpg"
 title: "What Netflix says about professional subtitling"
 date: 2026-10-19 09:30:36 +0300
 lang: EN

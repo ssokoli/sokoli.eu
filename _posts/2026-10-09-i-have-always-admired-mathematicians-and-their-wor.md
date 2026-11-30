@@ -1,4 +1,5 @@
 ---
+thumbnail: "/assets/journal/2026-10-09-7514321101297205249-1.jpg"
 title: "When AI leaves experts to explain the work"
 date: 2026-10-09 16:49:19 +0300
 lang: EN

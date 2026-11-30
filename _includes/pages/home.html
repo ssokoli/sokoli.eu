@@ -46,10 +46,17 @@
   <div class="rail">
     {% assign chosen = site.posts | where: "lang", X.post_lang %}
     {% for post in chosen limit: 8 %}
-    <a class="tile tile-post" href="{{ post.url | relative_url }}">
+    <a class="tile tile-post journal-card" href="{{ post.url | relative_url }}">
+      {% if post.thumbnail %}
+      <span class="journal-card-visual"><img src="{{ post.thumbnail | relative_url }}" alt="" loading="lazy" width="720" height="450"></span>
+      {% else %}
+      <span class="journal-card-visual journal-card-type" aria-hidden="true"><span>{{ post.visual_label | default: post.title | escape }}</span><i></i></span>
+      {% endif %}
+      <span class="journal-card-copy">
       <span class="tile-label">{{ post.date | date: T.datefmt }}</span>
       <span class="tile-title">{{ post.title | escape }}</span>
       <span class="tile-text">{{ post.excerpt | strip_html | truncate: 220 }}</span>
+      </span>
     </a>
     {% endfor %}
   </div>

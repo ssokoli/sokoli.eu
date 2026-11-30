@@ -1,4 +1,5 @@
 ---
+thumbnail: "/assets/journal/2026-10-17-7517171235919843328-1.jpg"
 title: "The opinion article \"How I used AI to become a chess grandmaster at 16\" is one…"
 date: 2026-10-17 13:34:44 +0300
 lang: EN

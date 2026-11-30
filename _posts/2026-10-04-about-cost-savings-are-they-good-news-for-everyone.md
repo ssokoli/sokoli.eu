@@ -1,4 +1,5 @@
 ---
+thumbnail: "/assets/journal/2026-10-04-7512433994064375809-1.jpg"
 title: "About cost savings: are they good news for everyone involved?"
 date: 2026-10-04 11:50:38 +0300
 lang: EN

@@ -276,3 +276,17 @@ a.project-image:hover{transform:translateY(-4px)}
   .tile{transition:none}
   a.tile:hover,a.tile:focus-visible{transform:none}
 }
+
+/* Homepage Journal: image-led editorial cards */
+.rail .journal-card{width:360px;padding:0;gap:0;overflow:hidden;min-height:0;border-color:var(--line);background:var(--surface)}
+.journal-card-visual{display:block;position:relative;width:100%;aspect-ratio:8/5;overflow:hidden;background:#20262e;border-bottom:1px solid var(--line)}
+.journal-card-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.journal-card-copy{display:flex;flex-direction:column;gap:12px;padding:22px 24px 26px}
+.journal-card .tile-label{font-size:16px;letter-spacing:.06em}
+.journal-card .tile-title{font-size:28px;line-height:1.08;text-transform:none;letter-spacing:0}
+.journal-card .tile-text{-webkit-line-clamp:3}
+.journal-card-type{display:flex;align-items:center;padding:30px;background:linear-gradient(135deg,#252b35,#12151b)}
+.journal-card-type>span{position:relative;z-index:1;max-width:13ch;font-family:var(--display);font-size:40px;font-weight:800;line-height:1.02;letter-spacing:-.01em;text-wrap:balance}
+.journal-card-type::before{content:"";position:absolute;width:160px;height:160px;right:-65px;top:-55px;border:22px solid var(--accent);border-radius:50%;opacity:.65}
+.journal-card-type i{position:absolute;width:84px;height:5px;left:30px;bottom:24px;background:var(--accent)}
+@media(max-width:640px){.rail .journal-card{width:min(320px,82vw)}.journal-card-copy{padding:20px}.journal-card-type>span{font-size:34px}}

@@ -1,4 +1,5 @@
 ---
+thumbnail: "/assets/journal/2026-10-23-7519434060138594304-1.jpg"
 title: "Lost in translation? Or maybe gained in translation?"
 date: 2026-10-23 19:26:24 +0300
 lang: EN

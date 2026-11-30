@@ -1,4 +1,5 @@
 ---
+thumbnail: "/assets/journal/2026-11-10-7526000956921225217-2.jpg"
 title: "Languages & The Media is where academics, researchers, practitioners, language…"
 date: 2026-11-10 21:20:54 +0200
 lang: EN

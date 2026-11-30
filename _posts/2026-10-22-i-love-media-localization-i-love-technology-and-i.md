@@ -1,4 +1,5 @@
 ---
+thumbnail: "/assets/journal/2026-10-22-7518933435848212480-1.jpg"
 title: "I love media localization. I love technology. And I love workflows."
 date: 2026-10-22 10:17:06 +0300
 lang: EN
