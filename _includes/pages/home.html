@@ -48,7 +48,7 @@
     {% for post in chosen limit: 8 %}
     <a class="tile tile-post journal-card" href="{{ post.url | relative_url }}">
       {% if post.thumbnail %}
-      <span class="journal-card-visual"><img src="{{ post.thumbnail | relative_url }}" alt="" loading="lazy" width="720" height="450"></span>
+      <span class="journal-card-visual"><img src="{{ post.thumbnail | relative_url }}" alt="" loading="lazy" width="720" height="450"{% if post.thumbnail_fit == 'contain' %} style="object-fit:contain;background:#fff"{% endif %}></span>
       {% else %}
       <span class="journal-card-visual journal-card-type" aria-hidden="true"><span>{{ post.visual_label | default: post.title | escape }}</span><i></i></span>
       {% endif %}

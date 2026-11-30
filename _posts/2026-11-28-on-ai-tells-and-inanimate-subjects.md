@@ -5,7 +5,8 @@ lang: EN
 excerpt: "If the spreadsheet decides and the workflow demands, where are the people responsible for the decisions and demands?"
 source: linkedin
 linkedin_id: "7532388455520100353"
-visual_label: "Inanimate subjects. Animate verbs."
+thumbnail: "/assets/journal/2026-11-28-7532388455520100353-1.jpg"
+thumbnail_fit: contain
 ---
 {% raw %}
 <p>On AI-tells and the overuse of inanimate subjects with animate verbs.</p>
@@ -29,3 +30,7 @@ Computational: LLMs may favour these constructions because they convey meaning u
 <p>I don't know if that's the reason I find this tendency annoying. Probably because the overuse of these formulations also obscures human agency, to say the least. If the spreadsheet decides and the workflow demands, where are the people responsible for the decisions and demands? #humaninvisibility</p>
 <p>28 November 2026</p>
 {% endraw %}
+
+<div class="post-media">
+  <img src="{{ '/assets/journal/2026-11-28-7532388455520100353-1.jpg' | relative_url }}" alt="On AI tells: Inanimate subjects, animate verbs. The spreadsheet decides X. The worksheet hoped to teach X. The text knows when to Y. The data doesn’t care about Z. The framework misunderstands W." width="800" height="519" loading="lazy">
+</div>
