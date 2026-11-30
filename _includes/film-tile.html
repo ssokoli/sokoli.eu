@@ -4,4 +4,6 @@
   {% else %}<span class="tile-blank">{{ w.title | escape }}</span>{% endif %}
   {% if include.name %}<span class="tile-name">{{ w.title | escape }}</span>{% endif %}
   <span class="tile-meta">{{ w.year }}{% if w.season %} <span class="sep" aria-hidden="true">|</span> {{ w.season }}{% endif %}{% if w.pair %} <span class="sep" aria-hidden="true">|</span> <span class="pair">{{ w.pair | replace: '>', '<span class="pair-sep">&gt;</span>' }}</span>{% endif %}{% if w.role %} <span class="sep" aria-hidden="true">|</span> {{ w.role | escape }}{% endif %}</span>
+  {% if w.director %}<span class="tile-meta">Director: {{ w.director | escape }}</span>{% endif %}
+  {% if w.subtitle_author %}<span class="tile-meta">Greek subtitles authored by {% if w.subtitle_author_url %}<a href="{{ w.subtitle_author_url | escape }}">{{ w.subtitle_author | escape }}</a>{% else %}{{ w.subtitle_author | escape }}{% endif %}</span>{% endif %}
 </div>
