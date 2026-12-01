@@ -5,6 +5,7 @@ lang: EN
 excerpt: "The CNC (Centre national du cinéma et de l’image animée), the French public agency that supports and regulates film and audiovisual production, adopted new rules that apply to funding applications submitted from 1 November."
 source: linkedin
 linkedin_url: "https://lnkd.in/p/dcB2BbK5"
+thumb: "/assets/journal/2026-11-24-cnc-subtitle-funding-quote.svg"
 thumbnail: "/assets/journal/2026-11-24-cnc-subtitle-funding-quote.svg"
 thumbnail_fit: contain
 ---
