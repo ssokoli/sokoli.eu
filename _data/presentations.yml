@@ -2,6 +2,7 @@
 # start: first day of the event (YYYY-MM-DD; YYYY-MM or YYYY when the day is not known).
 # coauthored: true lists the presentation under Co-authored presentations at the end of the page.
 # The presentations with Zabalbeascoa stay in the main list.
+# featured_first_author: true promotes first-authored collaborative presentations to the home rail and main talks list.
 
 - year: 2026
   start: "2026-12-12"
@@ -22,7 +23,7 @@
 
 - year: 2026
   start: "2026-12-02"
-  coauthored: true
+  featured_first_author: true
   authors: "Sokoli, S., Laskari, I., Zotaki, M. & Mavrommati, I."
   title: "Felt Ownership vs Expert-Judged Quality in AI-Assisted Graphic Design Education"
   venue: "EAI ArtsIT 2026, 15th International Conference on ArtsIT, Interactivity & Game Creation"
@@ -38,7 +39,7 @@
 
 - year: 2026
   start: "2026-10-28"
-  coauthored: true
+  featured_first_author: true
   authors: "Sokoli, S., Laskari, I., Zotaki, M. & Mavrommati, I."
   title: "Designing With and Without AI: Students' Ownership, Agency, and Self-Efficacy in Distance Graphic Design Education"
   venue: "I-HE2026 Conference: From Innovation to Impact, EADTU"
@@ -56,7 +57,7 @@
 
 - year: 2026
   start: "2026-06-19"
-  coauthored: true
+  featured_first_author: true
   authors: "Sokoli, S. & Mavrommati, E."
   title: "Universities as Anchor Institutions in Times of Fragmentation: Participatory SDG Co-Creation and Institutional Inclusion in the Greek Context"
   venue: "IAIE & HOU International Conference: Migration, the Global Quest for Educational Equity and Intercultural Education"
@@ -73,7 +74,7 @@
 
 - year: 2025
   start: "2025-11-07"
-  coauthored: true
+  featured_first_author: true
   authors: "Sokoli, S., Laskari, I. & Mavrommati, I."
   title: "Collaborative Curation in Distance Education for Design"
   venue: "EAI ArtsIT 2025, 14th International Conference on ArtsIT, Interactivity & Game Creation"
@@ -91,7 +92,7 @@
 
 - year: 2022
   start: "2022-10-19"
-  coauthored: true
+  featured_first_author: true
   authors: "Sokoli, S. & Arnaiz, V."
   title: "Online Training for the Language Industries"
   venue: "I-HE Conference: Digital Reset"
@@ -125,7 +126,7 @@
 
 - year: 2018
   start: "2018-07-03"
-  coauthored: true
+  featured_first_author: true
   authors: "Sokoli, S. & Espasa, E."
   title: "Multilingualism in Film Translation: Findings from the TRAFILM Project"
   venue: "6th IATIS International Conference, Hong Kong Baptist University"
@@ -150,7 +151,7 @@
 
 - year: 2016
   start: "2016-11-02"
-  coauthored: true
+  featured_first_author: true
   authors: "Sokoli, S. & Espasa, E."
   title: "Researching the Translation of Multilingual Films in Spain: the TRAFILM Project"
   venue: "Languages and the Media, 11th International Conference"
@@ -197,7 +198,7 @@
 
 - year: 2013
   start: "2013-11-20"
-  coauthored: true
+  featured_first_author: true
   authors: "Sokoli, S. & Delis, V."
   title: "Language Learning through Captioning and Revoicing of Clips"
   venue: "19th Sloan Consortium International Conference on Online Learning"
@@ -267,7 +268,7 @@
 
 - year: 2004
   start: "2004-05-22"
-  coauthored: true
+  featured_first_author: true
   authors: "Sokoli, S. & Papadakis, S."
   title: "La Traducción Audiovisual como Método de Enseñanza de Español y su Implementación mediante las TIC"
   venue: "Jornada sobre la Lengua Española e Italiana, Athens University"
