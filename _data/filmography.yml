@@ -7,7 +7,7 @@
   director: "David Fincher"
 
 - title: "Blade Runner 2099"
-  poster: "https://m.media-amazon.com/images/S/pv-target-images/914b48a26befa4e385b5d397bffae1b0c7a25311ba3ae6f96605826faefc3694._SX1920_FMavif_PQ65_.jpg"
+  poster: "/assets/posters/blade-runner-2099.jpg"
   year: "2026"
   type: series
   season: "S1"
@@ -15,7 +15,7 @@
   role: "Subtitle approval / creative supervision"
 
 - title: "Nine Perfect Strangers"
-  poster: "https://m.media-amazon.com/images/S/pv-target-images/b631196ed15b6103dd0e87b7af619ecca66648f82f71f70c10f95b36c84acda3._SX1080_FMjpg_.jpg"
+  poster: "/assets/posters/nine-perfect-strangers.jpg"
   year: "2025"
   type: series
   season: "S2"
