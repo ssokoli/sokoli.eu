@@ -37,7 +37,8 @@
 <section class="row">
   <div class="row-head"><h2>{{ T.nav.talks }}</h2><a href="{{ P | append: '/talks/' | relative_url }}">{{ U.all_talks }}</a></div>
   <div class="rail">
-    {% for tk in site.data.talks limit: 12 %}{% include talk-tile.html t=tk %}{% endfor %}
+    {% assign featured_talks = site.data.talks | sort: "start" | reverse %}
+    {% for tk in featured_talks limit: 12 %}{% include talk-tile.html t=tk mark="invited" %}{% endfor %}
   </div>
 </section>
 
