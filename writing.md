@@ -2,7 +2,6 @@
 layout: page
 permalink: /writing/
 title: Writing
-cue: "00:06:00,000"
 sitemap: false
 ---
 
