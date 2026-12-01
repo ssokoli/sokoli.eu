@@ -1,0 +1,22 @@
+{%- comment -%}
+  The timecode at the top of a page. Years and the rule are in _data/cues.yml.
+  The page shows the finished cue; assets/js/site.js counts the out time up
+  from the in time once, when the page opens.
+{%- endcomment -%}
+{%- assign cue_origin = site.data.cues.origin -%}
+{%- assign cue_now = site.time | date: '%Y' | plus: 0 -%}
+{%- assign cue_from = site.data.cues.pages[page.base] | default: cue_origin -%}
+{%- if cue_from == 'now' -%}
+  {%- assign cue_s0 = cue_now | minus: cue_origin -%}
+  {%- assign cue_s1 = cue_s0 | plus: 1 -%}
+{%- else -%}
+  {%- assign cue_s0 = cue_from | minus: cue_origin -%}
+  {%- assign cue_s1 = cue_now | minus: cue_origin -%}
+{%- endif -%}
+{%- assign cue_mm = cue_s0 | divided_by: 60 | prepend: '0' | slice: -2, 2 -%}
+{%- assign cue_ss = cue_s0 | modulo: 60 | prepend: '0' | slice: -2, 2 -%}
+{%- capture cue_in -%}00:{{ cue_mm }}:{{ cue_ss }},000{%- endcapture -%}
+{%- assign cue_mm = cue_s1 | divided_by: 60 | prepend: '0' | slice: -2, 2 -%}
+{%- assign cue_ss = cue_s1 | modulo: 60 | prepend: '0' | slice: -2, 2 -%}
+{%- capture cue_out -%}00:{{ cue_mm }}:{{ cue_ss }},000{%- endcapture -%}
+<p class="cue" aria-hidden="true">{{ cue_in }} --&gt; <b data-timecode data-start="{{ cue_in }}" data-end="{{ cue_out }}">{{ cue_out }}</b></p>

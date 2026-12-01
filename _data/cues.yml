@@ -1,0 +1,18 @@
+# Timecode at the top of each page.
+# Same rule as career.srt on the About page: one second per year, starting in 1995.
+# Each page's cue starts in the year that work began and ends in the current year,
+# so 2001 is 00:00:06,000 and 2026 is 00:00:31,000.
+# Keys are the page's `base` (the same in all six languages).
+# A page set to "now" runs from the current year to the next one.
+origin: 1995
+pages:
+  "/": 1995            # I start translating
+  "/about/": 1995      # I start translating
+  "/research/": 2001   # first publication
+  "/talks/": 2000      # first conference presentation
+  "/subtitles/": 2001  # I start subtitling
+  "/projects/": 2006   # first project on the Projects page (LeViS)
+  "/teaching/": 2000   # first teaching post (UAB)
+  "/journal/": 2018    # first Journal post
+  "/notes/": 2012      # first note
+  "/contact/": now
