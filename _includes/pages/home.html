@@ -37,7 +37,8 @@
 <section class="row">
   <div class="row-head"><h2>{{ T.nav.talks }}</h2><a href="{{ P | append: '/talks/' | relative_url }}">{{ U.all_talks }}</a></div>
   <div class="rail">
-    {% assign featured_talks = site.data.talks | sort: "start" | reverse %}
+    {% assign lam_talk = site.data.presentations | where: "title", "Thirty Years of Languages & The Media: How the Conference Discourse Has Evolved (1996–2026)" %}
+    {% assign featured_talks = site.data.talks | concat: lam_talk | sort: "start" | reverse %}
     {% for tk in featured_talks limit: 12 %}{% include talk-tile.html t=tk mark="invited" %}{% endfor %}
   </div>
 </section>
