@@ -2,7 +2,10 @@
 layout: default
 ---
 {%- assign origin_url = nil -%}
-{%- if page.linkedin_id -%}
+{%- if page.linkedin_url -%}
+  {%- assign origin_url = page.linkedin_url -%}
+  {%- assign origin_name = "LinkedIn" -%}
+{%- elsif page.linkedin_id -%}
   {%- assign origin_url = "https://www.linkedin.com/feed/update/urn:li:activity:" | append: page.linkedin_id | append: "/" -%}
   {%- assign origin_name = "LinkedIn" -%}
 {%- elsif page.x_id -%}
